@@ -6,14 +6,14 @@
     "author": "Aris Ripandi <aris@duck.com>",
     "license": "MIT",
     "homepage": "https://litte.dev",
-    "funding": "https://github.com/riipandi/litte?sponsor=1",
+    "funding": "https://github.com/riipandi/litte-ui?sponsor=1",
     "repository": {
         "type": "git",
-        "url": "https://github.com/riipandi/litte",
+        "url": "https://github.com/riipandi/litte-ui",
         "directory": "packages/litte-components"
     },
     "bugs": {
-        "url": "https://github.com/riipandi/litte/issues"
+        "url": "https://github.com/riipandi/litte-ui/issues"
     },
     "main": "./dist/esm/index.js",
     "types": "./dist/esm/index.d.ts",

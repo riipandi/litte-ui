@@ -9,26 +9,26 @@
     <a href="https://www.typescriptlang.org">
         <img src="https://img.shields.io/badge/TypeScript-v5.9-blue.svg?logo=TypeScript&logoColor=blue" alt="TypeScript v5.9" />
     </a>
-    <a href="https://github.com/riipandi/litte/blob/main/LICENSE">
-        <img src="https://img.shields.io/github/license/riipandi/litte?color=green" alt="License" />
+    <a href="https://github.com/riipandi/litte-ui/blob/main/LICENSE">
+        <img src="https://img.shields.io/github/license/riipandi/litte-ui?color=green" alt="License" />
     </a>
     <a href="https://www.npmjs.com/package/litte">
         <img src="https://img.shields.io/npm/dm/litte?color=orange&label=downloads" alt="npm downloads" />
     </a>
-    <a href="https://github.com/riipandi/litte/graphs/contributors">
+    <a href="https://github.com/riipandi/litte-ui/graphs/contributors">
         <img src="https://img.shields.io/badge/Contributions-welcome-gray.svg?labelColor=blue" alt="Contributions welcome" />
     </a>
-    <!-- <a href="https://github.com/riipandi/litte/releases">
-        <img src="https://img.shields.io/github/v/release/riipandi/litte?logo=npm&logoColor=white" alt="Release" />
+    <!-- <a href="https://github.com/riipandi/litte-ui/releases">
+        <img src="https://img.shields.io/github/v/release/riipandi/litte-ui?logo=npm&logoColor=white" alt="Release" />
     </a>
-    <a href="https://github.com/riipandi/litte/actions/workflows/ci-test.yml">
-        <img src="https://github.com/riipandi/litte/actions/workflows/ci-test.yml/badge.svg" alt="CI Test" />
+    <a href="https://github.com/riipandi/litte-ui/actions/workflows/ci-test.yml">
+        <img src="https://github.com/riipandi/litte-ui/actions/workflows/ci-test.yml/badge.svg" alt="CI Test" />
     </a>
-    <a href="https://github.com/riipandi/litte/actions/workflows/ci-build.yml">
-        <img src="https://github.com/riipandi/litte/actions/workflows/ci-build.yml/badge.svg" alt="CI Build" />
+    <a href="https://github.com/riipandi/litte-ui/actions/workflows/ci-build.yml">
+        <img src="https://github.com/riipandi/litte-ui/actions/workflows/ci-build.yml/badge.svg" alt="CI Build" />
     </a>
-    <a href="https://github.com/riipandi/litte/actions/workflows/release.yml">
-        <img src="https://github.com/riipandi/litte/actions/workflows/release.yml/badge.svg" alt="CI Release" />
+    <a href="https://github.com/riipandi/litte-ui/actions/workflows/release.yml">
+        <img src="https://github.com/riipandi/litte-ui/actions/workflows/release.yml/badge.svg" alt="CI Release" />
     </a> -->
 </p>
 
@@ -171,7 +171,7 @@ See the [LICENSE][license-mit] file for more information.
 [![Made by](https://badgen.net/badge/icon/Aris%20Ripandi?label=Made+by&color=black&labelColor=black)][riipandi-x]
 
 <!-- link reference definition -->
-[license-mit]: https://github.com/riipandi/litte/blob/main/LICENSE
+[license-mit]: https://github.com/riipandi/litte-ui/blob/main/LICENSE
 [lit]: https://lit.dev
 [typescript]: https://www.typescriptlang.org
 [tldr-mit]: https://www.tldrlegal.com/license/mit-license

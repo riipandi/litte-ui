@@ -5,7 +5,7 @@ export const customTheme = create({
   base: 'dark',
   brandTitle: 'UI Components',
   brandUrl: '/',
-  brandImage: `https://raw.githubusercontent.com/riipandi/litte/main/docs/public/brand/text-mark-dark.png`,
+  brandImage: `https://raw.githubusercontent.com/riipandi/litte-ui/main/docs/public/brand/text-mark-dark.png`,
   brandTarget: '_self',
   fontBase: `"Mona Sans Variable", BlinkMacSystemFont, -apple-system, Roboto, Aptos, Helvetica, Arial, sans-serif`,
   fontCode: `"Maple Mono", SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace`,

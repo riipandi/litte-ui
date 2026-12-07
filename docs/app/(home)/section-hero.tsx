@@ -33,7 +33,7 @@ export default function SectionHero() {
           <div className="mx-auto mb-12 max-w-lg py-8 text-center md:max-w-3xl lg:mb-0 xl:max-w-5xl">
             <div className="mb-6 py-2">
               <Link
-                href="https://github.com/riipandi/litte"
+                href="https://github.com/riipandi/litte-ui"
                 className="inline-flex items-center rounded-full border border-green-300 bg-green-100 px-5 py-1 text-green-900 hover:bg-green-100/70"
                 target="_blank"
                 rel="noopener noreferrer"

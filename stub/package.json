@@ -8,10 +8,10 @@
     "homepage": "https://litte.dev",
     "repository": {
         "type": "git",
-        "url": "https://github.com/riipandi/litte"
+        "url": "https://github.com/riipandi/litte-ui"
     },
     "bugs": {
-        "url": "https://github.com/riipandi/litte/issues"
+        "url": "https://github.com/riipandi/litte-ui/issues"
     },
     "main": "./dist/index.js",
     "types": "./dist/index.d.ts",

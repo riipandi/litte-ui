@@ -66,7 +66,7 @@ export default function Navigation() {
                   <span className="sr-only">Search</span>
                 </button>
                 <Link
-                  href="https://github.com/riipandi/litte"
+                  href="https://github.com/riipandi/litte-ui"
                   className="inline-flex items-center justify-center rounded-full border border-gray-950 bg-gray-950 px-4 py-2 font-medium text-sm text-white transition duration-200 hover:border-gray-800 hover:bg-gray-800"
                   target="_blank"
                   rel="noreferrer noopener"
